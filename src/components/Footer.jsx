@@ -1,4 +1,4 @@
-import { ArrowUpRight, Instagram, Waves } from "lucide-react";
+import { ArrowUpRight, Instagram } from "lucide-react";
 import { Link } from "react-router-dom";
 import { siteInfo } from "../data/siteInfo.js";
 
@@ -8,8 +8,7 @@ export default function Footer() {
       <div className="section-wrap footer-main">
         <div className="footer-brand">
           <Link className="brand brand-light" to="/">
-            <span className="brand-mark"><Waves size={22} strokeWidth={2.5} /></span>
-            <span className="brand-copy"><strong>KIVU</strong><small>AQUASTORM</small></span>
+            <img className="brand-logo" src="/images/kivu-aquastorm-logo.jpg" alt="KIVU AQUASTORM swimming team" />
           </Link>
           <p>Find your current. Find your people.</p>
         </div>

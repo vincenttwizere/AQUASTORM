@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
-import { Menu, X, Waves } from "lucide-react";
+import { Menu, X } from "lucide-react";
 
 const links = [
   ["About", "/about"],
@@ -22,7 +22,7 @@ export default function Header() {
     <header className="site-header">
       <div className="section-wrap header-inner">
         <Link className="brand" to="/" aria-label="Kivu Aquastorm home" onClick={closeMenu}>
-          <span className="brand-mark"><Waves size={22} strokeWidth={2.5} /></span>
+          <img className="brand-logo" src="/images/kivu-aquastorm-logo.jpg" alt="KIVU AQUASTORM swimming team" />
           <span className="brand-copy"><strong>KIVU</strong><small>AQUASTORM</small></span>
         </Link>
         <button

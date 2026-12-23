@@ -46,6 +46,7 @@ button, select { cursor: pointer; }
 .site-header { position: sticky; z-index: 10; top: 0; height: 78px; background: rgba(255,255,255,.97); border-bottom: 1px solid rgba(7,27,51,.08); backdrop-filter: blur(14px); }
 .header-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--navy); }
+.brand-logo { display: block; width: 68px; height: 68px; border-radius: 50%; object-fit: cover; background: #f3f1ed; }
 .brand-mark { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 12px; color: var(--navy); background: var(--aqua); }
 .brand-copy { display: flex; flex-direction: column; line-height: 1; }
 .brand-copy strong { font: 800 17px Manrope, sans-serif; letter-spacing: .13em; }
@@ -62,6 +63,7 @@ button, select { cursor: pointer; }
 .footer-main { display: grid; grid-template-columns: 1fr 1.4fr; gap: 70px; padding-top: 68px; padding-bottom: 56px; }
 .brand-light { color: white; }
 .brand-light .brand-mark { color: var(--navy); }
+.brand-light .brand-logo { width: 84px; height: 84px; }
 .footer-brand p { margin: 18px 0 0; color: #91a6ba; font-size: 14px; }
 .footer-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
 .footer-links h2 { margin: 0 0 17px; color: white; font: 700 12px Manrope, sans-serif; letter-spacing: .09em; text-transform: uppercase; }
@@ -355,6 +357,7 @@ button, select { cursor: pointer; }
 }
 @media (max-width: 760px) {
   .site-header { height: 70px; }
+  .site-header .brand-logo { width: 62px; height: 62px; }
   .menu-toggle { display: flex; }
   .primary-nav { position: absolute; top: 69px; right: 0; left: 0; display: none; align-items: stretch; gap: 0; padding: 10px 22px 20px; border-bottom: 1px solid #e1eaf0; background: white; box-shadow: 0 16px 24px rgba(7,27,51,.09); }
   .primary-nav.is-open { display: flex; flex-direction: column; }
