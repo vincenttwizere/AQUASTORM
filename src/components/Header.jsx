@@ -1,18 +1,19 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
-import { Menu, X } from "lucide-react";
-
-const links = [
-  ["About", "/about"],
-  ["Team", "/team"],
-  ["Training", "/training"],
-  ["Events", "/events"],
-  ["Gallery", "/gallery"],
-  ["News", "/news"],
-];
+import { Globe, Menu, X } from "lucide-react";
+import { useLanguage } from "../i18n.jsx";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
+  const { language, setLanguage, t } = useLanguage();
+  const links = [
+    [t.nav.about, "/about"],
+    [t.nav.team, "/team"],
+    [t.nav.training, "/training"],
+    [t.nav.events, "/events"],
+    [t.nav.gallery, "/gallery"],
+    [t.nav.news, "/news"],
+  ];
 
   function closeMenu() {
     setOpen(false);
@@ -41,7 +42,15 @@ export default function Header() {
               {label}
             </NavLink>
           ))}
-          <NavLink className="nav-join" to="/join" onClick={closeMenu}>Join the team <span aria-hidden="true">↗</span></NavLink>
+          <NavLink className="nav-join" to="/join" onClick={closeMenu}>{t.nav.join} <span aria-hidden="true">↗</span></NavLink>
+          <label className="language-select" aria-label="Choose language">
+            <Globe size={15} aria-hidden="true" />
+            <select value={language} onChange={(event) => setLanguage(event.target.value)}>
+              <option value="en">English</option>
+              <option value="fr">Français</option>
+              <option value="rw">Kinyarwanda</option>
+            </select>
+          </label>
         </nav>
       </div>
     </header>

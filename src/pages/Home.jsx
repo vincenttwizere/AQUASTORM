@@ -4,23 +4,25 @@ import Button from "../components/Button.jsx";
 import Photo from "../components/Photo.jsx";
 import SectionHeading from "../components/SectionHeading.jsx";
 import { homeContent } from "../data/home.js";
+import { useLanguage } from "../i18n.jsx";
 
 export default function Home() {
+  const { t } = useLanguage();
   return (
     <>
       <section className="home-hero">
         <Photo id="photo-1530549387789-4c1017266635" alt="Swimmer powering through bright blue water" width={1800} loading="eager" className="home-hero-image" />
         <div className="home-hero-shade" />
         <div className="section-wrap home-hero-content">
-          <div className="hero-kicker"><span /> A team that moves as one</div>
+          <div className="hero-kicker"><span /> {t.home.kicker}</div>
           <h1 className="display-title">KIVU<br /><span>AQUASTORM</span></h1>
-          <p>Find your current.<br />Find your people.</p>
-          <Button to="/join">Join the team</Button>
-          <a className="hero-scroll" href="#welcome"><span>Scroll to explore</span><ArrowDown size={16} aria-hidden="true" /></a>
+          <p>{t.home.tag}<br />{t.home.people}</p>
+          <Button to="/join">{t.home.join}</Button>
+          <a className="hero-scroll" href="#welcome"><span>{t.home.scroll}</span><ArrowDown size={16} aria-hidden="true" /></a>
         </div>
         <div className="hero-aside" aria-hidden="true"><span>SWIM</span><i /></div>
         <div className="hero-event">
-          <span className="eyebrow">On the horizon</span>
+          <span className="eyebrow">{t.home.horizon}</span>
           <strong>{homeContent.nextEvent.label}</strong>
           <span><CalendarDays size={14} /> {homeContent.nextEvent.date}</span>
           <span><MapPin size={14} /> {homeContent.nextEvent.location}</span>
@@ -29,28 +31,28 @@ export default function Home() {
 
       <section id="welcome" className="welcome-section section-wrap">
         <div className="welcome-copy">
-          <span className="eyebrow">More than a swim team</span>
-          <h2 className="display-title">Strong strokes.<br /><span>Stronger together.</span></h2>
+          <span className="eyebrow">{t.home.more}</span>
+          <h2 className="display-title">{t.home.strong}<br /><span>{t.home.together}</span></h2>
         </div>
         <div className="welcome-description">
-          <p>Whether you’re finding your rhythm or chasing a new personal best, there’s a place for you in our lane. KIVU AQUASTORM is a community built on courage, commitment, and showing up for each other.</p>
-          <Link className="text-link" to="/about">Get to know us <ArrowUpRight size={17} /></Link>
+          <p>{t.home.welcome}</p>
+          <Link className="text-link" to="/about">{t.home.know} <ArrowUpRight size={17} /></Link>
         </div>
         <div className="welcome-mark" aria-hidden="true"><Waves size={96} strokeWidth={1} /></div>
       </section>
 
       <section className="event-strip">
         <div className="section-wrap event-strip-inner">
-          <div><span className="eyebrow">Make waves with us</span><h2 className="display-title">Next up: {homeContent.nextEvent.label}</h2></div>
+          <div><span className="eyebrow">{t.home.make}</span><h2 className="display-title">{t.home.next} {homeContent.nextEvent.label}</h2></div>
           <div className="event-strip-meta"><span><CalendarDays size={17} />{homeContent.nextEvent.date}</span><span><MapPin size={17} />{homeContent.nextEvent.location}</span></div>
-          <Button to="/events" variant="outline">See all events</Button>
+          <Button to="/events" variant="outline">{t.home.seeEvents}</Button>
         </div>
       </section>
 
       <section className="news-section section-wrap">
         <div className="section-topline">
-          <SectionHeading eyebrow="From the pool deck" title="The latest" description="Team moments, updates, and stories worth sharing." />
-          <Link to="/news" className="text-link desktop-link">All stories <ArrowUpRight size={17} /></Link>
+          <SectionHeading eyebrow={t.home.from} title={t.home.latest} description={t.home.stories} />
+          <Link to="/news" className="text-link desktop-link">{t.home.allStories} <ArrowUpRight size={17} /></Link>
         </div>
         <div className="news-grid">
           {homeContent.news.map((story, index) => (
@@ -61,23 +63,23 @@ export default function Home() {
             </Link>
           ))}
         </div>
-        <Link to="/news" className="text-link mobile-link">All stories <ArrowUpRight size={17} /></Link>
+        <Link to="/news" className="text-link mobile-link">{t.home.allStories} <ArrowUpRight size={17} /></Link>
       </section>
 
       <section className="sponsor-section">
         <div className="section-wrap sponsor-inner">
-          <div><span className="eyebrow">Stronger currents, together</span><h2 className="display-title">Proudly powered<br />by our community.</h2><p>We’re grateful to the partners who help our swimmers go further.</p></div>
+          <div><span className="eyebrow">{t.home.stronger}</span><h2 className="display-title">{t.home.powered}<br />{t.home.community}</h2><p>{t.home.partners}</p></div>
           <div className="sponsor-slots">
-            {homeContent.sponsors.map((sponsor, index) => <div className="sponsor-slot" key={`${sponsor}-${index}`}><span>YOUR LOGO</span><small>{sponsor}</small></div>)}
+            {homeContent.sponsors.map((sponsor, index) => <div className="sponsor-slot" key={`${sponsor}-${index}`}><span>{t.home.yourLogo}</span><small>{sponsor}</small></div>)}
           </div>
-          <Link to="/contact" className="sponsor-link">Become a partner <ArrowUpRight size={17} /></Link>
+          <Link to="/contact" className="sponsor-link">{t.home.become} <ArrowUpRight size={17} /></Link>
         </div>
       </section>
 
       <section className="home-cta">
         <div className="section-wrap home-cta-inner">
-          <div><span className="eyebrow">Your lane is waiting</span><h2 className="display-title">Ready to make<br />a splash?</h2></div>
-          <Button to="/join" variant="light">Find your place</Button>
+          <div><span className="eyebrow">{t.home.lane}</span><h2 className="display-title">{t.home.splash}<br />{t.home.splashEnd}</h2></div>
+          <Button to="/join" variant="light">{t.home.place}</Button>
         </div>
       </section>
     </>

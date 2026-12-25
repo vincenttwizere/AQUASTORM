@@ -1,8 +1,10 @@
 import { ArrowUpRight, Instagram } from "lucide-react";
 import { Link } from "react-router-dom";
 import { siteInfo } from "../data/siteInfo.js";
+import { useLanguage } from "../i18n.jsx";
 
 export default function Footer() {
+  const { t } = useLanguage();
   return (
     <footer className="site-footer">
       <div className="section-wrap footer-main">
@@ -10,17 +12,17 @@ export default function Footer() {
           <Link className="brand brand-light" to="/">
             <img className="brand-logo" src="/images/kivu-aquastorm-logo.jpg" alt="KIVU AQUASTORM swimming team" />
           </Link>
-          <p>Find your current. Find your people.</p>
+          <p>{t.footer.tagline}</p>
         </div>
         <div className="footer-links">
-          <div><h2>Explore</h2><Link to="/about">Our story</Link><Link to="/team">The team</Link><Link to="/training">Training</Link><Link to="/events">Events & results</Link></div>
-          <div><h2>Get involved</h2><Link to="/join">Join us</Link><Link to="/news">Latest news</Link><Link to="/contact">Contact</Link><Link to="/gallery">Gallery</Link></div>
-          <div><h2>Say hello</h2><p>{siteInfo.location}</p><a href={siteInfo.social.instagram} target="_blank" rel="noreferrer"><Instagram size={16} aria-hidden="true" /> Instagram profile placeholder <ArrowUpRight size={14} aria-hidden="true" /></a></div>
+          <div><h2>{t.footer.explore}</h2><Link to="/about">{t.footer.story}</Link><Link to="/team">{t.footer.theTeam}</Link><Link to="/training">{t.footer.training}</Link><Link to="/events">{t.footer.events}</Link></div>
+          <div><h2>{t.footer.involved}</h2><Link to="/join">{t.footer.join}</Link><Link to="/news">{t.footer.latest}</Link><Link to="/contact">{t.footer.contact}</Link><Link to="/gallery">{t.footer.gallery}</Link></div>
+          <div><h2>{t.footer.hello}</h2><p>{siteInfo.location}</p><a href={siteInfo.social.instagram} target="_blank" rel="noreferrer"><Instagram size={16} aria-hidden="true" /> {t.footer.instagram} <ArrowUpRight size={14} aria-hidden="true" /></a></div>
         </div>
       </div>
       <div className="section-wrap footer-bottom">
         <span>© {new Date().getFullYear()} KIVU AQUASTORM</span>
-        <span>Built on teamwork. Powered by water.</span>
+        <span>{t.footer.bottom}</span>
       </div>
     </footer>
   );
