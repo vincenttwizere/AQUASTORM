@@ -12,6 +12,7 @@ import News from "./pages/News.jsx";
 import Team from "./pages/Team.jsx";
 import Training from "./pages/Training.jsx";
 import { articles } from "./data/news.js";
+import { translateText, useLanguage } from "./i18n.jsx";
 
 const routeMeta = {
   "/": ["KIVU AQUASTORM | Find your current", "Meet KIVU AQUASTORM, a welcoming swimming team built on courage, commitment, and showing up for each other."],
@@ -27,12 +28,13 @@ const routeMeta = {
 
 function PageMetadata() {
   const { pathname } = useLocation();
+  const { language } = useLanguage();
 
   useEffect(() => {
     const article = pathname.startsWith("/news/") ? articles.find((item) => pathname === `/news/${item.slug}`) : null;
     const metadata = article
-      ? [`${article.title} | KIVU AQUASTORM`, article.excerpt]
-      : routeMeta[pathname] || ["Page Not Found | KIVU AQUASTORM", "The page you requested could not be found."];
+      ? [`${translateText(article.title, language)} | KIVU AQUASTORM`, translateText(article.excerpt, language)]
+      : (routeMeta[pathname] || ["Page Not Found | KIVU AQUASTORM", "The page you requested could not be found."]).map((text) => translateText(text, language));
     document.title = metadata[0];
     let description = document.querySelector('meta[name="description"]');
     if (!description) {
@@ -41,7 +43,7 @@ function PageMetadata() {
       document.head.appendChild(description);
     }
     description.content = metadata[1];
-  }, [pathname]);
+  }, [pathname, language]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -51,7 +53,9 @@ function PageMetadata() {
 }
 
 function NotFound() {
-  return <section className="not-found-section section-wrap"><span className="eyebrow">Lost your lane?</span><h1 className="display-title">This page isn’t<br />in our pool.</h1><p>We couldn’t find the page you were looking for.</p><Link className="button button-primary" to="/">Back to home <span aria-hidden="true">↗</span></Link></section>;
+  const { language } = useLanguage();
+  const tx = (text) => translateText(text, language);
+  return <section className="not-found-section section-wrap"><span className="eyebrow">{tx("Lost your lane?")}</span><h1 className="display-title">{tx("This page isn’t")}<br />{tx("in our pool.")}</h1><p>{tx("We couldn’t find the page you were looking for.")}</p><Link className="button button-primary" to="/">{tx("Back to home")} <span aria-hidden="true">↗</span></Link></section>;
 }
 
 export default function App() {
