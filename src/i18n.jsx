@@ -23,6 +23,14 @@ const translations = {
       partners: "We’re grateful to the partners who help our swimmers go further.",
       yourLogo: "YOUR LOGO", become: "Become a partner", lane: "Your lane is waiting",
       splash: "Ready to make", splashEnd: "a splash?", place: "Find your place",
+      testimonialEyebrow: "Voices from the team",
+      testimonialTitle: "What our community says",
+      testimonialDescription: "The confidence, friendships, and progress our swimmers and families experience together.",
+      testimonials: [
+        { quote: "KIVU AQUASTORM has given me a place to grow in confidence, work toward new goals, and feel supported every time I enter the water.", name: "Aline M.", role: "Swimmer", initials: "AM" },
+        { quote: "What stands out is the team spirit. The coaches know each swimmer, and every achievement—big or small—is celebrated together.", name: "Jean-Claude N.", role: "Parent", initials: "JN" },
+        { quote: "Joining the team helped me find my rhythm and a group of people who make every training session something to look forward to.", name: "Divine U.", role: "New swimmer", initials: "DU" },
+      ],
     },
   },
   fr: {
@@ -76,6 +84,14 @@ const translations = {
       partners: "Nous remercions les partenaires qui aident nos nageurs à aller plus loin.",
       yourLogo: "VOTRE LOGO", become: "Devenir partenaire", lane: "Votre couloir vous attend",
       splash: "Prêt à faire", splashEnd: "une éclaboussure ?", place: "Trouver votre place",
+      testimonialEyebrow: "Ils parlent de notre équipe",
+      testimonialTitle: "Ce que dit notre communauté",
+      testimonialDescription: "La confiance, les amitiés et les progrès que nos nageurs et leurs familles vivent ensemble.",
+      testimonials: [
+        { quote: "KIVU AQUASTORM m’a donné un espace pour gagner en confiance, viser de nouveaux objectifs et me sentir soutenue à chaque entrée dans l’eau.", name: "Aline M.", role: "Nageuse", initials: "AM" },
+        { quote: "Ce qui ressort le plus, c’est l’esprit d’équipe. Les entraîneurs connaissent chaque nageur et chaque réussite, petite ou grande, est célébrée ensemble.", name: "Jean-Claude N.", role: "Parent", initials: "JN" },
+        { quote: "Rejoindre l’équipe m’a aidée à trouver mon rythme et à rencontrer des personnes qui rendent chaque entraînement agréable.", name: "Divine U.", role: "Nouvelle nageuse", initials: "DU" },
+      ],
     },
   },
   rw: {
@@ -129,6 +145,14 @@ const translations = {
       partners: "Turashimira abafatanyabikorwa bafasha abatoza bacu kugera kure.",
       yourLogo: "IKIMENYETSO CYAWE", become: "Ba umufatanyabikorwa", lane: "Uruhari rwawe rurategereje",
       splash: "Witeguye gutera", splashEnd: "isumo?", place: "Shaka aho uri",
+      testimonialEyebrow: "Amagambo ava mu ikipe",
+      testimonialTitle: "Umuryango wacu uvuga iki",
+      testimonialDescription: "Ibyiringiro, ubucuti n’iterambere abanywogaji n’imiryango byacu babona hamwe.",
+      testimonials: [
+        { quote: "KIVU AQUASTORM yampaye ahantu ho kwiyubaka, kugera ku ntego nshya no kumva nshyigikiwe buri gihe ninjira mu mazi.", name: "Aline M.", role: "Umwogaji", initials: "AM" },
+        { quote: "Ikigaragara cyane ni umutima w’ikipe. Abatoza bazi buri mwogaji, kandi buri ntsinzi—niba nini cyangwa nto—yizihizwa hamwe.", name: "Jean-Claude N.", role: "Umubyeyi", initials: "JN" },
+        { quote: "Injira mu ikipe yafashije kubona injyana yanjye no guhura n’abantu batuma buri myitozo iba ikintu nitegureye.", name: "Divine U.", role: "Umwogaji mushya", initials: "DU" },
+      ],
     },
   },
 };

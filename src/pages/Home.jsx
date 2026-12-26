@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight, CalendarDays, MapPin, Waves } from "lucide-react";
+import { ArrowDown, ArrowUpRight, CalendarDays, MapPin, Quote, Waves } from "lucide-react";
 import { Link } from "react-router-dom";
 import Button from "../components/Button.jsx";
 import Photo from "../components/Photo.jsx";
@@ -64,6 +64,24 @@ export default function Home() {
           ))}
         </div>
         <Link to="/news" className="text-link mobile-link">{t.home.allStories} <ArrowUpRight size={17} /></Link>
+      </section>
+
+      <section className="testimonial-section">
+        <div className="section-wrap">
+          <SectionHeading eyebrow={t.home.testimonialEyebrow} title={t.home.testimonialTitle} description={t.home.testimonialDescription} />
+          <div className="testimonial-grid">
+            {t.home.testimonials.map((testimonial, index) => (
+              <article className={`testimonial-card${index === 0 ? " testimonial-card-featured" : ""}`} key={testimonial.name}>
+                <Quote className="testimonial-quote-icon" size={30} strokeWidth={1.8} aria-hidden="true" />
+                <blockquote>{testimonial.quote}</blockquote>
+                <div className="testimonial-person">
+                  <span className="testimonial-avatar" aria-hidden="true">{testimonial.initials}</span>
+                  <div><strong>{testimonial.name}</strong><span>{testimonial.role}</span></div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
       </section>
 
       <section className="sponsor-section">
