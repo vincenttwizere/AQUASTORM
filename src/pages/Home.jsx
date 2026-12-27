@@ -72,7 +72,7 @@ export default function Home() {
           <div className="testimonial-grid">
             {t.home.testimonials.map((testimonial) => (
               <article className="testimonial-card" key={testimonial.name}>
-                <Photo id={testimonial.image} alt="" width={180} className="testimonial-avatar" />
+                <Photo id={testimonial.image} alt="" width={180} loading="eager" className="testimonial-avatar" />
                 <div className="testimonial-person">
                   <strong>{testimonial.name}</strong>
                   <span>{testimonial.role}</span>
