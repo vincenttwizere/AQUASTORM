@@ -5,5 +5,6 @@ export const siteInfo = {
   social: {
     instagram: "https://www.instagram.com/",
     facebook: "https://www.facebook.com/",
+    tiktok: "https://www.tiktok.com/",
   },
 };
