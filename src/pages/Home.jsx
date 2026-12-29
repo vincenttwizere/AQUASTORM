@@ -87,9 +87,6 @@ export default function Home() {
       <section className="sponsor-section">
         <div className="section-wrap sponsor-inner">
           <div><span className="eyebrow">{t.home.stronger}</span><h2 className="display-title">{t.home.powered}<br />{t.home.community}</h2><p>{t.home.partners}</p></div>
-          <div className="sponsor-slots">
-            {homeContent.sponsors.map((sponsor, index) => <div className="sponsor-slot" key={`${sponsor}-${index}`}><span>{t.home.yourLogo}</span><small>{sponsor}</small></div>)}
-          </div>
           <Link to="/contact" className="sponsor-link">{t.home.become} <ArrowUpRight size={17} /></Link>
         </div>
       </section>

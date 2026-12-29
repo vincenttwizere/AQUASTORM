@@ -148,13 +148,9 @@ button, select { cursor: pointer; }
 .testimonial-person > span { color: #4f5963; font-size: 12px; }
 .testimonial-card blockquote { margin: 12px 0 0; color: #252b31; font: 400 13px/1.6 "DM Sans",sans-serif; }
 .sponsor-section { padding: 77px 0; background: #eaf5f8; }
-.sponsor-inner { display: grid; grid-template-columns: 1fr 1.3fr; align-items: center; gap: 24px 70px; }
+.sponsor-inner { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 24px 70px; }
 .sponsor-inner h2 { margin: 13px 0; font-size: clamp(2.3rem, 4vw, 3.3rem); }
 .sponsor-inner > div:first-child > p { max-width: 360px; color: #62758a; font-size: 13px; line-height: 1.7; }
-.sponsor-slots { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; }
-.sponsor-slot { display: flex; min-height: 115px; flex-direction: column; align-items: center; justify-content: center; gap: 8px; border: 1px dashed #9bb9c7; border-radius: 8px; color: #55778c; background: rgba(255,255,255,.7); }
-.sponsor-slot > span { font: 800 13px Manrope,sans-serif; letter-spacing: .1em; }
-.sponsor-slot small { font-size: 9px; }
 .sponsor-link { display: inline-flex; align-items: center; gap: 9px; justify-self: end; color: var(--lake); font-size: 12px; font-weight: 800; }
 .home-cta { position: relative; padding: 72px 0; overflow: hidden; color: white; background: linear-gradient(110deg, #0b3155 0%, #1264a3 100%); }
 .home-cta::after { position: absolute; top: -160px; right: -55px; width: 430px; height: 430px; border: 1px solid rgba(85,221,224,.18); border-radius: 46%; content: ""; transform: rotate(22deg); box-shadow: 0 0 0 34px rgba(85,221,224,.04), 0 0 0 68px rgba(85,221,224,.03); }
@@ -413,7 +409,6 @@ button, select { cursor: pointer; }
   .sponsor-section { padding: 58px 0; }
   .sponsor-inner { grid-template-columns: 1fr; gap: 22px; }
   .sponsor-link { justify-self: start; }
-  .sponsor-slot { min-height: 95px; }
   .home-cta { padding: 57px 0; }
   .home-cta-inner { align-items: flex-start; flex-direction: column; gap: 25px; }
   .footer-main { grid-template-columns: 1fr; gap: 36px; padding-top: 49px; padding-bottom: 35px; }
@@ -502,10 +497,6 @@ button, select { cursor: pointer; }
   .news-card-meta { font-size: 10px; }
   .testimonial-grid { grid-template-columns: 1fr; }
   .testimonial-card { min-height: 0; padding: 23px 20px; }
-  .sponsor-slots { gap: 7px; }
-  .sponsor-slot { min-height: 80px; }
-  .sponsor-slot > span { font-size: 10px; }
-  .sponsor-slot small { font-size: 7px; }
   .footer-links { grid-template-columns: repeat(2,1fr); row-gap: 22px; }
   .footer-links > div:last-child { grid-column: span 2; }
   .footer-bottom { align-items: flex-start; flex-direction: column; gap: 8px; font-size: 8px; }
