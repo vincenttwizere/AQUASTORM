@@ -1,4 +1,4 @@
-import { ArrowUpRight, Facebook, Instagram, Music2 } from "lucide-react";
+import { Facebook, Instagram, Music2 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { siteInfo } from "../data/siteInfo.js";
 import { useLanguage } from "../i18n.jsx";
@@ -28,7 +28,7 @@ export default function Footer() {
             <p>{siteInfo.location}</p>
             {socialLinks.map(({ label, href, Icon }) => (
               <a key={label} href={href} target="_blank" rel="noopener noreferrer">
-                <Icon size={16} aria-hidden="true" /> {label} <ArrowUpRight size={14} aria-hidden="true" />
+                <Icon size={16} aria-hidden="true" /> {label}
               </a>
             ))}
           </div>
