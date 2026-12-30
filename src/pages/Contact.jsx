@@ -34,7 +34,32 @@ export default function Contact() {
         </form>
       </section>
       <section className="map-section section-wrap" aria-label={tx("Team location")}>
-        <div className="map-placeholder"><span className="map-grid" aria-hidden="true" /><span className="map-pin"><MapPin size={24} /></span><div><span className="eyebrow">{tx("Find the pool")}</span><h2 className="display-title">{tx("Rubavu")}<br />{tx("Lake Kivu")}</h2><p>{tx("KIVU AQUASTORM training location")}</p></div><div className="map-label">KIVU AQUASTORM <span>RUBAVU, RWANDA</span></div></div>
+        <div className="map-placeholder">
+          <iframe
+            className="map-embed"
+            title={tx("Map showing Rubavu on Lake Kivu")}
+            src="https://www.openstreetmap.org/export/embed.html?bbox=29.1500%2C-1.7700%2C29.2800%2C-1.6100&layer=mapnik&marker=-1.6794%2C29.2228"
+            loading="lazy"
+          />
+          <div className="map-place-marker" aria-label={tx("Rubavu, Lake Kivu")}>
+            <MapPin size={18} aria-hidden="true" />
+            <span>{tx("Rubavu")}</span>
+            <small>{tx("Lake Kivu")}</small>
+          </div>
+          <div className="map-location-card">
+            <span className="eyebrow">{tx("Find the pool")}</span>
+            <h2 className="display-title">{tx("Rubavu")}<br />{tx("Lake Kivu")}</h2>
+            <p>{tx("KIVU AQUASTORM training location")}</p>
+            <a
+              className="text-link"
+              href="https://www.openstreetmap.org/?mlat=-1.6794&mlon=29.2228#map=13/-1.6794/29.2228"
+              target="_blank"
+              rel="noreferrer"
+            >
+              {tx("Open map")} <ArrowUpRight size={15} />
+            </a>
+          </div>
+        </div>
       </section>
     </>
   );

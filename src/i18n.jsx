@@ -249,6 +249,8 @@ const translatedText = {
     "Team location": "Emplacement de l’équipe", "Find the pool": "Trouver le bassin", "Location details": "Détails du lieu", "coming soon.": "à venir.",
     "Team location has not been provided yet.": "Le lieu de l’équipe n’a pas encore été fourni.", "LOCATION PLACEHOLDER": "EMPLACEMENT PROVISOIRE",
     "Rubavu": "Rubavu", "Lake Kivu": "Lac Kivu", "KIVU AQUASTORM training location": "Lieu d’entraînement de KIVU AQUASTORM",
+    "Map showing Rubavu on Lake Kivu": "Carte montrant Rubavu sur le lac Kivu", "Open map": "Ouvrir la carte",
+    "Rubavu, Lake Kivu": "Rubavu, lac Kivu",
   },
   rw: {
     "Our story": "Inkuru yacu", "A team with": "Ikipe ifite", "good current.": "umugezi mwiza.",
@@ -314,6 +316,8 @@ const translatedText = {
     "Team location": "Aho ikipe iherereye", "Find the pool": "Shaka ikidendezi", "Location details": "Ibisobanuro by’aho", "coming soon.": "bizaza vuba.",
     "Team location has not been provided yet.": "Aho ikipe iherereye ntirashyirwaho.", "LOCATION PLACEHOLDER": "AHO HAGENEWE",
     "Rubavu": "Rubavu", "Lake Kivu": "Ikiyaga cya Kivu", "KIVU AQUASTORM training location": "Aho KIVU AQUASTORM ihugurira",
+    "Map showing Rubavu on Lake Kivu": "Ikarita yerekana Rubavu ku kiyaga cya Kivu", "Open map": "Fungura ikarita",
+    "Rubavu, Lake Kivu": "Rubavu, Ikiyaga cya Kivu",
   },
 };
 
