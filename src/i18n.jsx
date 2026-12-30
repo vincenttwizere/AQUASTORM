@@ -2,7 +2,7 @@ import { createContext, useContext, useEffect, useMemo, useState } from "react";
 
 const translations = {
   en: {
-    nav: { about: "About", team: "Team", training: "Training", events: "Events", gallery: "Gallery", news: "News", join: "Join the team" },
+    nav: { about: "About", team: "Team", training: "Training", events: "Events", gallery: "Gallery", news: "News", join: "Join the team", support: "Support" },
     footer: {
       tagline: "Find your current. Find your people.",
       explore: "Explore", involved: "Get involved", hello: "Say hello",
@@ -66,7 +66,7 @@ const translations = {
     "Respect": "Respect", "We look after each other, our coaches, and the water we share.": "Nous veillons les uns sur les autres, sur nos entraîneurs et sur l’eau que nous partageons.",
     "In the water, together": "Dans l’eau, ensemble", "Ready for the next session": "Prêt pour la prochaine séance", "Every lap counts": "Chaque longueur compte", "Find your current": "Trouvez votre courant", "Stronger, stroke by stroke": "Plus forts, mouvement après mouvement", "Our kind of together": "Notre façon d’être ensemble",
     "Swimmer moving through a lane in a blue pool": "Nageur avançant dans un couloir d’une piscine bleue", "Swimming pool lanes ready for training": "Couloirs de piscine prêts pour l’entraînement", "Water splashing during a swim practice": "Éclaboussures d’eau pendant une séance", "Blue water and pool lane ropes": "Eau bleue et lignes de couloir", "Swimmer training in clear pool water": "Nageur s’entraînant dans une eau claire", "A calm swimming pool before a team session": "Piscine calme avant une séance d’équipe",
-    nav: { about: "À propos", team: "Équipe", training: "Entraînement", events: "Événements", gallery: "Galerie", news: "Actualités", join: "Rejoindre l’équipe" },
+    nav: { about: "À propos", team: "Équipe", training: "Entraînement", events: "Événements", gallery: "Galerie", news: "Actualités", join: "Rejoindre l’équipe", support: "Assistance" },
     footer: {
       tagline: "Trouvez votre courant. Trouvez votre équipe.",
       explore: "Explorer", involved: "Participer", hello: "Nous contacter",
@@ -130,7 +130,7 @@ const translations = {
     "Respect": "Icyubahiro", "We look after each other, our coaches, and the water we share.": "Dufatana urukundo, abatoza bacu n’amazi dusangiye.",
     "In the water, together": "Mu mazi, hamwe", "Ready for the next session": "Twiteguye isomo rikurikira", "Every lap counts": "Buri cyogejwe kibara", "Find your current": "Shaka umugezi wawe", "Stronger, stroke by stroke": "Dukomeye, urugendo ku rundi", "Our kind of together": "Uburyo bwacu bwo kuba hamwe",
     "Swimmer moving through a lane in a blue pool": "Umwogaji urimo kunyura mu nzira y’ikidendezi kibisi", "Swimming pool lanes ready for training": "Umuhanda w’ikidendezi witeguye amahugurwa", "Water splashing during a swim practice": "Amazi yijimye mu gihe cy’amahugurwa", "Blue water and pool lane ropes": "Amazi y’ibisi n’imigozi y’umuhanda", "Swimmer training in clear pool water": "Umwogaji utoza mu mazi meza", "A calm swimming pool before a team session": "Ikidendezi gituje mbere y’isomo ry’ikipe",
-    nav: { about: "Ibyerekeye", team: "Ikipe", training: "Amahugurwa", events: "Ibirori", gallery: "Amafoto", news: "Amakuru", join: "Injira mu kipe" },
+    nav: { about: "Ibyerekeye", team: "Ikipe", training: "Amahugurwa", events: "Ibirori", gallery: "Amafoto", news: "Amakuru", join: "Injira mu kipe", support: "Ubufasha" },
     footer: {
       tagline: "Shaka umugezi wawe. Shaka abantu bawe.",
       explore: "Reba", involved: "Tangira gufatanya", hello: "Tuvugishe",

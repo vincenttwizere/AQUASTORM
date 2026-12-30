@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
-import { Globe, Menu, X } from "lucide-react";
+import { Globe, Headphones, Menu, X } from "lucide-react";
 import { useLanguage } from "../i18n.jsx";
 
 export default function Header() {
@@ -51,6 +51,10 @@ export default function Header() {
               <option value="rw">Kinyarwanda</option>
             </select>
           </label>
+          <NavLink className={({ isActive }) => isActive ? "nav-support active" : "nav-support"} to="/contact" onClick={closeMenu}>
+            <Headphones size={16} aria-hidden="true" />
+            <span>{t.nav.support}</span>
+          </NavLink>
         </nav>
       </div>
     </header>
