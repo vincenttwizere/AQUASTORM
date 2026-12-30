@@ -248,6 +248,7 @@ const translatedText = {
     "Drop us a message": "Envoyez-nous un message", "Your name": "Votre nom", "What’s on your mind?": "Comment pouvons-nous vous aider ?", "Tell us how we can help (at least 10 characters)": "Expliquez-nous comment nous aider (10 caractères minimum)", "Send message": "Envoyer le message",
     "Team location": "Emplacement de l’équipe", "Find the pool": "Trouver le bassin", "Location details": "Détails du lieu", "coming soon.": "à venir.",
     "Team location has not been provided yet.": "Le lieu de l’équipe n’a pas encore été fourni.", "LOCATION PLACEHOLDER": "EMPLACEMENT PROVISOIRE",
+    "Rubavu": "Rubavu", "Lake Kivu": "Lac Kivu", "KIVU AQUASTORM training location": "Lieu d’entraînement de KIVU AQUASTORM",
   },
   rw: {
     "Our story": "Inkuru yacu", "A team with": "Ikipe ifite", "good current.": "umugezi mwiza.",
@@ -312,6 +313,7 @@ const translatedText = {
     "Drop us a message": "Twandikire ubutumwa", "Your name": "Izina ryawe", "What’s on your mind?": "Ni iki kiri mu mutwe?", "Tell us how we can help (at least 10 characters)": "Tubwire uko twagufasha (byibura inyuguti 10)", "Send message": "Ohereza ubutumwa",
     "Team location": "Aho ikipe iherereye", "Find the pool": "Shaka ikidendezi", "Location details": "Ibisobanuro by’aho", "coming soon.": "bizaza vuba.",
     "Team location has not been provided yet.": "Aho ikipe iherereye ntirashyirwaho.", "LOCATION PLACEHOLDER": "AHO HAGENEWE",
+    "Rubavu": "Rubavu", "Lake Kivu": "Ikiyaga cya Kivu", "KIVU AQUASTORM training location": "Aho KIVU AQUASTORM ihugurira",
   },
 };
 

@@ -34,7 +34,7 @@ export default function Contact() {
         </form>
       </section>
       <section className="map-section section-wrap" aria-label={tx("Team location")}>
-        <div className="map-placeholder"><span className="map-grid" aria-hidden="true" /><span className="map-pin"><MapPin size={24} /></span><div><span className="eyebrow">{tx("Find the pool")}</span><h2 className="display-title">{tx("Location details")}<br />{tx("coming soon.")}</h2><p>{tx("Team location has not been provided yet.")}</p></div><div className="map-label">KIVU AQUASTORM <span>{tx("LOCATION PLACEHOLDER")}</span></div></div>
+        <div className="map-placeholder"><span className="map-grid" aria-hidden="true" /><span className="map-pin"><MapPin size={24} /></span><div><span className="eyebrow">{tx("Find the pool")}</span><h2 className="display-title">{tx("Rubavu")}<br />{tx("Lake Kivu")}</h2><p>{tx("KIVU AQUASTORM training location")}</p></div><div className="map-label">KIVU AQUASTORM <span>RUBAVU, RWANDA</span></div></div>
       </section>
     </>
   );

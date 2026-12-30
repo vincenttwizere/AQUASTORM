@@ -1,5 +1,5 @@
 export const siteInfo = {
-  location: "[Add team location]",
+  location: "Rubavu, Lake Kivu",
   email: "[Add team email]",
   phone: "[Add team phone]",
   social: {
