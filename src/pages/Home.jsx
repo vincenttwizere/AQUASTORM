@@ -69,17 +69,33 @@ export default function Home() {
       <section className="testimonial-section">
         <div className="section-wrap">
           <SectionHeading eyebrow={t.home.testimonialEyebrow} title={t.home.testimonialTitle} description={t.home.testimonialDescription} centered />
-          <div className="testimonial-grid">
-            {t.home.testimonials.map((testimonial) => (
-              <article className="testimonial-card" key={testimonial.name}>
-                <Photo id={testimonial.image} alt="" width={180} loading="eager" className="testimonial-avatar" />
-                <div className="testimonial-person">
-                  <strong>{testimonial.name}</strong>
-                  <span>{testimonial.role}</span>
-                </div>
-                <blockquote>{testimonial.quote}</blockquote>
-              </article>
-            ))}
+          <div className="testimonial-marquee">
+            <div className="testimonial-track">
+              <div className="testimonial-set">
+                {t.home.testimonials.map((testimonial) => (
+                  <article className="testimonial-card" key={testimonial.name}>
+                    <Photo id={testimonial.image} alt="" width={180} loading="eager" className="testimonial-avatar" />
+                    <div className="testimonial-person">
+                      <strong>{testimonial.name}</strong>
+                      <span>{testimonial.role}</span>
+                    </div>
+                    <blockquote>{testimonial.quote}</blockquote>
+                  </article>
+                ))}
+              </div>
+              <div className="testimonial-set" aria-hidden="true">
+                {t.home.testimonials.map((testimonial) => (
+                  <article className="testimonial-card" key={`${testimonial.name}-duplicate`}>
+                    <Photo id={testimonial.image} alt="" width={180} loading="eager" className="testimonial-avatar" />
+                    <div className="testimonial-person">
+                      <strong>{testimonial.name}</strong>
+                      <span>{testimonial.role}</span>
+                    </div>
+                    <blockquote>{testimonial.quote}</blockquote>
+                  </article>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
